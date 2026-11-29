@@ -11,20 +11,20 @@ then
       sudo dnf config-manager setopt fedora-cisco-openh264.enabled=1
       sudo dnf install https://mirrors.rpmfusion.org/free/fedora/rpmfusion-free-release-$(rpm -E %fedora).noarch.rpm https://mirrors.rpmfusion.org/nonfree/fedora/rpmfusion-nonfree-release-$(rpm -E %fedora).noarch.rpm
       sudo dnf group install development-tools
-      sudo dnf install zsh vim-enhanced tmux neovim fastfetch mosh ripgrep fd-find luarocks gawk curl fzf unzip rpmfusion-\*-appstream-data
+      sudo dnf install zsh vim-enhanced tmux neovim fastfetch mosh ripgrep fd-find luarocks gawk curl fzf unzip lazygit rpmfusion-\*-appstream-data
       ;;
     ubuntu*)
-      sudo apt install zsh vim tmux neovim fastfetch mosh rust-ripgrep rust-fdfind gawk curl fzf unzip build-essential
+      sudo apt install zsh vim tmux neovim fastfetch mosh rust-ripgrep rust-fdfind gawk curl fzf unzip build-essential lazygit
       ;;
     opensuse*)
       sudo zypper install -t pattern devel_basis
-      sudo zypper install zsh vim tmux fastfetch mosh ripgrep fd lua54-luarocks gawk curl fzf unzip
+      sudo zypper install zsh vim tmux fastfetch mosh ripgrep fd lua54-luarocks gawk curl fzf unzip lazygit
       ;;
     debian*)
-      sudo apt install vim tmux neovim fastfetch mosh rust-ripgrep rust-fdfind luarocks gawk curl fzf unzip build-essential
+      sudo apt install vim tmux neovim fastfetch mosh rust-ripgrep rust-fdfind luarocks gawk curl fzf unzip build-essential lazygit
       ;;
     *)
-      pkcon install zsh vim-enhanced tmux neovim fastfetch mosh ripgrep fd-find luarocks gawk curl fzf unzip gcc
+      pkcon install zsh vim-enhanced tmux neovim fastfetch mosh ripgrep fd-find luarocks gawk curl fzf unzip gcc lazygit
       ;;
     esac
   fi
