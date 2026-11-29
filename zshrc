@@ -1,10 +1,6 @@
 # Set PATH
 ## Add homebrew to path if on macOS
-if [[ $OSTYPE == "darwin"* ]]
-then
-	export PATH=/opt/homebrew/bin:$PATH
-fi
-export PATH=$HOME/bin:$HOME/.local/bin:$PATH:/var/lib/flatpak/exports/bin:/usr/local/sbin:/usr/sbin:/sbin
+export PATH=$HOME/bin:$HOME/.local/bin:$PATH:/opt/homebrew/bin:/var/lib/flatpak/exports/bin
 
 # Set MANPATH
 export MANPATH=/usr/local/man:$MANPATH
@@ -22,10 +18,7 @@ setopt nonomatch
 export EDITOR=vim
 
 # Set aliases
-alias doas="sudo"
 alias vim="nvim"
-alias emacs="emacs -nw"
-alias less="nvim +Man!"
 
 # Antigen configuration
 # Install Antigen if missing
